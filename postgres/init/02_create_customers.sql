@@ -1,0 +1,13 @@
+
+
+-- # CREATE A TABLE for customers
+
+CREATE TABLE IF NOT EXIST crm.customers(
+
+    customer_id INTEGER AUTOINCREMENT PRIMARY KEY,
+    first_name VARCHAR(100) NOT NULL,
+    last_name VARCHAR(100) NOT NULL,
+    email VARCHAR(255) NOT NULL UNIQUE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+
+);
